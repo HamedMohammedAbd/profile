@@ -9,6 +9,7 @@ const skills = [
     { name: 'Dart', color: '#0ea5e9', position: [1.5, -1.2, 0] },
     { name: 'UI/UX', color: '#8b5cf6', position: [0, 2, -0.5] },
     { name: 'Git', color: '#f43f5e', position: [0, -2, -1] },
+    { name: 'GenAI', color: '#10b981', position: [0, 0, 1.5] },
 ]
 
 export const SkillOrb = ({ name, color, position }: any) => {
@@ -53,15 +54,28 @@ export default function Skills() {
                             Core <span className="text-gradient">Arsenal</span>
                         </h2>
                         <p className="text-slate-400 text-lg leading-relaxed mb-8">
-                            A carefully curated stack of technologies I use to build scalable, high-performance applications.
+                            A carefully curated stack of technologies I use to build scalable, high-performance applications and modern designs.
                         </p>
                         <div className="space-y-4">
-                            {['Cross-Platform Mastery', 'High-Performance UI', 'Cloud Integration'].map((item) => (
+                            {['Cross-Platform Mastery', 'High-Performance UI', 'Cloud Integration', 'AI-Assisted Development'].map((item) => (
                                 <div key={item} className="flex items-center gap-3">
                                     <div className="w-1.5 h-1.5 rounded-full bg-primary" />
                                     <span className="text-slate-300 font-mono text-sm">{item}</span>
                                 </div>
                             ))}
+                        </div>
+
+                        <div className="mt-10 p-5 glass rounded-2xl border border-primary/20 bg-primary/5 flex items-start gap-4">
+                            <div className="mt-1">
+                                <span className="flex h-3 w-3 relative">
+                                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                                    <span className="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                                </span>
+                            </div>
+                            <div>
+                                <h3 className="text-white font-bold text-sm tracking-wide uppercase font-mono">Certified</h3>
+                                <p className="text-slate-300 text-sm mt-1">Google Prompt Engineering</p>
+                            </div>
                         </div>
                     </motion.div>
                 </div>

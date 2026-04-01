@@ -19,9 +19,12 @@ export default function Navbar() {
                 <motion.div
                     initial={{ opacity: 0, x: -20 }}
                     animate={{ opacity: 1, x: 0 }}
-                    className="text-2xl font-bold text-gradient tracking-tighter"
+                    className="flex items-center gap-2"
                 >
-                    PORTFOLIO.
+                    <img src="/assets/logo.png" alt="Hamed Abdelrahman Logo" className="h-10 w-10 md:h-12 md:w-12 rounded-xl object-contain shadow-[0_0_15px_rgba(6,182,212,0.5)]" />
+                    <span className="text-xl font-bold text-gradient tracking-tighter hidden sm:block">
+                        HAMED.
+                    </span>
                 </motion.div>
 
                 {/* Desktop Nav */}
