@@ -36,7 +36,7 @@ export default function Hero() {
                         </h1>
                     </div>
                     <p className="text-slate-400 text-lg md:text-xl md:mt-6 mt-2 max-w-lg leading-relaxed">
-                        I am a mobile application developer specializing in building high-performance cross-platform apps using Flutter and modern technologies.
+                        I am a Computer System Engineering graduate and mobile application developer specializing in building high-performance cross-platform apps using Flutter and modern technologies.
                     </p>
 
                     <div className="flex flex-wrap gap-4 mt-8 md:mt-10">

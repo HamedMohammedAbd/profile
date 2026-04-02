@@ -37,13 +37,13 @@ export default function About() {
 
                             <div className="space-y-6">
                                 <p className="text-xl md:text-2xl font-bold text-white text-right leading-relaxed" dir="rtl">
-                                    أنا مطور تطبيقات موبايل متخصص في بناء تطبيقات عالية الأداء باستخدام Flutter والتقنيات الحديثة، وأسعى دائماً لبناء تجارب مستخدم استثنائية.
+                                    أنا خريج هندسة أنظمة حاسوب ومطور تطبيقات موبايل متخصص في بناء تطبيقات عالية الأداء باستخدام Flutter والتقنيات الحديثة، وأسعى دائماً لبناء تجارب مستخدم استثنائية.
                                 </p>
 
                                 <div className="w-full h-px bg-white/10" />
 
                                 <p className="text-lg text-slate-400 leading-relaxed italic">
-                                    "I am a mobile application developer specializing in building high-performance cross-platform apps using Flutter and modern technologies."
+                                    "I am a Computer System Engineering graduate and mobile application developer specializing in building high-performance cross-platform apps using Flutter and modern technologies."
                                 </p>
                             </div>
                         </div>

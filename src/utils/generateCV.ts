@@ -64,38 +64,49 @@ export const generateCV = () => {
     doc.text("• Backend & Cloud: Firebase, Node.js, REST APIs", 20, 146);
     doc.text("• Tools: Git, GitHub, VS Code, Figma", 20, 153);
     
-    // 6. Certifications
+    // 6. Education
     doc.setFont("helvetica", "bold");
     doc.setFontSize(14);
     doc.setTextColor(30, 30, 30);
-    doc.text("Certifications", 20, 168);
+    doc.text("Education", 20, 168);
 
     doc.setFont("helvetica", "normal");
     doc.setFontSize(11);
     doc.setTextColor(80, 80, 80);
-    doc.text("• Google Prompt Engineering Certificate", 20, 178);
+    doc.text("• Computer System Engineering", 20, 178);
 
-    // 7. Projects (Brief)
+    // 7. Certifications
     doc.setFont("helvetica", "bold");
     doc.setFontSize(14);
     doc.setTextColor(30, 30, 30);
-    doc.text("Selected Projects", 20, 193);
+    doc.text("Certifications", 20, 193);
+
+    doc.setFont("helvetica", "normal");
+    doc.setFontSize(11);
+    doc.setTextColor(80, 80, 80);
+    doc.text("• Google Prompt Engineering Certificate", 20, 203);
+
+    // 8. Projects (Brief)
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(14);
+    doc.setTextColor(30, 30, 30);
+    doc.text("Selected Projects", 20, 218);
 
     doc.setFont("helvetica", "bold");
     doc.setFontSize(12);
-    doc.text("FluxStore - Premium Ecommerce App", 20, 203);
+    doc.text("FluxStore - Premium Ecommerce App", 20, 228);
     doc.setFont("helvetica", "normal");
     doc.setFontSize(11);
     const proj1 = "A fully-featured marketplace application with real-time inventory management, AR product viewing, and seamless payment integration. Built using Flutter, Firebase, and Node.js.";
-    doc.text(doc.splitTextToSize(proj1, 170), 20, 210);
+    doc.text(doc.splitTextToSize(proj1, 170), 20, 235);
 
     doc.setFont("helvetica", "bold");
     doc.setFontSize(12);
-    doc.text("Shoppe - Modern Fashion Retail", 20, 233);
+    doc.text("Shoppe - Modern Fashion Retail", 20, 258);
     doc.setFont("helvetica", "normal");
     doc.setFontSize(11);
     const proj2 = "Reimagining the digital shopping experience with dynamic UI patterns, personalized recommendations, and instant checkout. Built using Flutter and Provider.";
-    doc.text(doc.splitTextToSize(proj2, 170), 20, 240);
+    doc.text(doc.splitTextToSize(proj2, 170), 20, 265);
 
     // Footer
     doc.setFontSize(9);

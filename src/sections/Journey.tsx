@@ -28,10 +28,10 @@ const milestones = [
     },
     {
         type: "education",
-        title: "B.Sc. in Computer Science",
-        org: "Metropolis University",
-        date: "2017 - 2021",
-        desc: "Specialized in Software Engineering and Mobile Human-Computer Interaction.",
+        title: "Computer System Engineering",
+        org: "University Graduate",
+        date: "2018 - 2022",
+        desc: "Specialized in Computer Systems, Software Engineering, and Hardware-Software Integration.",
         icon: <GraduationCap size={20} />
     }
 ]
